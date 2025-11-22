@@ -30,7 +30,7 @@ class StopWatch(QWidget):
                                 padding:5px;
                                  
                            }
-                           QPushButton:hover{     
+                           QPushButton:hover{     # hover font
                                 font-size:30px;
                                 font-family:bold;
                                 background-color:hsl(124, 83%, 48%);
